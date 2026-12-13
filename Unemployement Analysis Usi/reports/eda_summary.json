@@ -1,0 +1,107 @@
+{
+  "overall_kpis": {
+    "observations": 740,
+    "regions": 28,
+    "overall_mean_unemployment": 11.79,
+    "overall_median_unemployment": 8.35,
+    "overall_mean_lpr": 42.63,
+    "peak_single_observation": {
+      "region": "Puducherry",
+      "area": "Urban",
+      "date": "2020-04-30",
+      "rate": 76.74
+    },
+    "peak_national_month": "2020-05",
+    "peak_national_month_mean": 24.88
+  },
+  "covid_impact": {
+    "pre_covid_mean": 9.51,
+    "pre_covid_median": 7.12,
+    "lockdown_mean": 24.26,
+    "lockdown_median": 19.96,
+    "unlock_june_mean": 11.9,
+    "percentage_point_surge": 14.75,
+    "relative_multiplier": 2.55,
+    "april_employment_drop_vs_precovid_pct": -32.67,
+    "mann_whitney_u_stat": 43319.5,
+    "mann_whitney_p_value": 3.718345947876845e-21,
+    "welch_t_stat": 8.410001216682538,
+    "welch_p_value": 1.8504152016216682e-13
+  },
+  "area_comparison": {
+    "rural_mean": 10.32,
+    "urban_mean": 13.17,
+    "rural_lockdown_mean": 21.48,
+    "urban_lockdown_mean": 26.93,
+    "area_mann_whitney_p_value": 8.496904115109218e-07,
+    "adf_statistic": 2.361708803625932,
+    "adf_p_value": 0.9989911349497571,
+    "seasonal_amplitude_6m": 2.6771999781387716,
+    "urban_higher_states_count": 23,
+    "rural_higher_states_count": 4
+  },
+  "state_highlights": {
+    "top_5_covid_shock_states": {
+      "Puducherry": {
+        "pre_covid_mean": 1.59,
+        "lockdown_mean": 75.42,
+        "shock_delta": 73.82
+      },
+      "Jharkhand": {
+        "pre_covid_mean": 14.28,
+        "lockdown_mean": 57.12,
+        "shock_delta": 42.84
+      },
+      "Tamil Nadu": {
+        "pre_covid_mean": 2.84,
+        "lockdown_mean": 40.85,
+        "shock_delta": 38.02
+      },
+      "Bihar": {
+        "pre_covid_mean": 13.83,
+        "lockdown_mean": 47.25,
+        "shock_delta": 33.41
+      },
+      "Karnataka": {
+        "pre_covid_mean": 3.23,
+        "lockdown_mean": 24.47,
+        "shock_delta": 21.24
+      }
+    },
+    "top_5_low_lockdown_states": {
+      "Jammu & Kashmir": {
+        "pre_covid_mean": 17.22,
+        "lockdown_mean": 7.59,
+        "shock_delta": -9.63
+      },
+      "Sikkim": {
+        "pre_covid_mean": 6.26,
+        "lockdown_mean": 8.51,
+        "shock_delta": 2.25
+      },
+      "Uttarakhand": {
+        "pre_covid_mean": 5.8,
+        "lockdown_mean": 9.44,
+        "shock_delta": 3.64
+      },
+      "Assam": {
+        "pre_covid_mean": 6.37,
+        "lockdown_mean": 9.51,
+        "shock_delta": 3.13
+      },
+      "Meghalaya": {
+        "pre_covid_mean": 4.0,
+        "lockdown_mean": 11.02,
+        "shock_delta": 7.02
+      }
+    }
+  },
+  "clustering": {
+    "optimal_k": 2,
+    "silhouette_score": 0.479,
+    "cluster_counts": {
+      "Cluster 1: Baseline / Low-to-Moderate Shock": 24,
+      "Cluster 2: Severe Lockdown Shock Outliers": 4
+    }
+  }
+}

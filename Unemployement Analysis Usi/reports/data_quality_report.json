@@ -1,0 +1,116 @@
+{
+  "raw_row_count": 768,
+  "raw_columns": [
+    "Region",
+    " Date",
+    " Frequency",
+    " Estimated Unemployment Rate (%)",
+    " Estimated Employed",
+    " Estimated Labour Participation Rate (%)",
+    "Area"
+  ],
+  "whitespace_header_columns": [
+    " Date",
+    " Frequency",
+    " Estimated Unemployment Rate (%)",
+    " Estimated Employed",
+    " Estimated Labour Participation Rate (%)"
+  ],
+  "blank_rows_removed": 28,
+  "partial_null_rows_removed": 0,
+  "duplicate_rows_removed": 0,
+  "whitespace_value_fixes": {
+    "Region": 0,
+    "Date": 740,
+    "Frequency": 359,
+    "Area": 0
+  },
+  "missing_values_post_clean": {
+    "region": 0,
+    "date": 0,
+    "frequency": 0,
+    "unemployment_rate": 0,
+    "employed": 0,
+    "labour_participation_rate": 0,
+    "area": 0
+  },
+  "clean_row_count": 740,
+  "clean_column_count": 23,
+  "date_range": {
+    "start": "2019-05-31",
+    "end": "2020-06-30",
+    "unique_months": 14
+  },
+  "regions_count": 28,
+  "areas": [
+    "Rural",
+    "Urban"
+  ],
+  "area_counts": {
+    "Urban": 381,
+    "Rural": 359
+  },
+  "covid_phase_counts": {
+    "Pre-Covid (May 2019-Feb 2020)": 536,
+    "Lockdown Shock (Apr-May 2020)": 102,
+    "Onset (Mar 2020)": 52,
+    "Unlock Recovery (Jun 2020)": 50
+  },
+  "incomplete_region_area_panels": [
+    {
+      "region": "Assam",
+      "area": "Rural",
+      "months_observed": 12
+    },
+    {
+      "region": "Chandigarh",
+      "area": "Urban",
+      "months_observed": 12
+    },
+    {
+      "region": "Goa",
+      "area": "Rural",
+      "months_observed": 12
+    },
+    {
+      "region": "Goa",
+      "area": "Urban",
+      "months_observed": 12
+    },
+    {
+      "region": "Jammu & Kashmir",
+      "area": "Rural",
+      "months_observed": 11
+    },
+    {
+      "region": "Jammu & Kashmir",
+      "area": "Urban",
+      "months_observed": 10
+    },
+    {
+      "region": "Meghalaya",
+      "area": "Urban",
+      "months_observed": 13
+    },
+    {
+      "region": "Puducherry",
+      "area": "Rural",
+      "months_observed": 12
+    },
+    {
+      "region": "Sikkim",
+      "area": "Rural",
+      "months_observed": 5
+    },
+    {
+      "region": "Sikkim",
+      "area": "Urban",
+      "months_observed": 12
+    },
+    {
+      "region": "Uttarakhand",
+      "area": "Rural",
+      "months_observed": 13
+    }
+  ]
+}

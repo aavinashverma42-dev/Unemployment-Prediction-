@@ -1,0 +1,323 @@
+{
+  "split_info": {
+    "strategy": "Stratified 80/20 split by covid_phase",
+    "train_rows": 592,
+    "test_rows": 148,
+    "features_used": [
+      "region",
+      "area",
+      "macro_zone",
+      "covid_phase",
+      "labour_participation_rate",
+      "log_employed",
+      "month",
+      "quarter",
+      "month_index",
+      "month_sin",
+      "month_cos",
+      "is_covid_era",
+      "is_lockdown_shock"
+    ],
+    "target": "unemployment_rate"
+  },
+  "best_model": {
+    "rmse": 5.0812,
+    "rmse_ci_95": [
+      4.1636,
+      5.9944
+    ],
+    "mae": 3.3977,
+    "mae_ci_95": [
+      2.7998,
+      4.0446
+    ],
+    "medae": 1.9561,
+    "r2": 0.7868,
+    "r2_ci_95": [
+      0.6416,
+      0.8674
+    ],
+    "model": "Gradient Boosting",
+    "cv_rmse_mean": 5.6314,
+    "cv_rmse_std": 1.2459,
+    "cv_r2_mean": 0.7086,
+    "train_time_sec": 0.3603,
+    "test_infer_ms": 5.117
+  },
+  "all_models": [
+    {
+      "rmse": 5.0812,
+      "rmse_ci_95": [
+        4.1636,
+        5.9944
+      ],
+      "mae": 3.3977,
+      "mae_ci_95": [
+        2.7998,
+        4.0446
+      ],
+      "medae": 1.9561,
+      "r2": 0.7868,
+      "r2_ci_95": [
+        0.6416,
+        0.8674
+      ],
+      "model": "Gradient Boosting",
+      "cv_rmse_mean": 5.6314,
+      "cv_rmse_std": 1.2459,
+      "cv_r2_mean": 0.7086,
+      "train_time_sec": 0.3603,
+      "test_infer_ms": 5.117
+    },
+    {
+      "rmse": 5.5354,
+      "rmse_ci_95": [
+        4.4539,
+        6.6028
+      ],
+      "mae": 3.6204,
+      "mae_ci_95": [
+        2.9591,
+        4.324
+      ],
+      "medae": 2.2237,
+      "r2": 0.747,
+      "r2_ci_95": [
+        0.5471,
+        0.861
+      ],
+      "model": "Extra Trees",
+      "cv_rmse_mean": 5.7701,
+      "cv_rmse_std": 1.2608,
+      "cv_r2_mean": 0.6754,
+      "train_time_sec": 0.3082,
+      "test_infer_ms": 64.282
+    },
+    {
+      "rmse": 5.9849,
+      "rmse_ci_95": [
+        4.6216,
+        7.3012
+      ],
+      "mae": 3.6806,
+      "mae_ci_95": [
+        2.9335,
+        4.4617
+      ],
+      "medae": 1.9091,
+      "r2": 0.7042,
+      "r2_ci_95": [
+        0.5239,
+        0.8076
+      ],
+      "model": "Random Forest",
+      "cv_rmse_mean": 6.634,
+      "cv_rmse_std": 2.0402,
+      "cv_r2_mean": 0.6053,
+      "train_time_sec": 0.4496,
+      "test_infer_ms": 56.178
+    },
+    {
+      "rmse": 6.0783,
+      "rmse_ci_95": [
+        4.6425,
+        7.6542
+      ],
+      "mae": 3.6925,
+      "mae_ci_95": [
+        2.9475,
+        4.5308
+      ],
+      "medae": 2.0693,
+      "r2": 0.6949,
+      "r2_ci_95": [
+        0.4132,
+        0.831
+      ],
+      "model": "HistGradient Boosting",
+      "cv_rmse_mean": 7.0669,
+      "cv_rmse_std": 1.6734,
+      "cv_r2_mean": 0.5478,
+      "train_time_sec": 0.2955,
+      "test_infer_ms": 8.588
+    },
+    {
+      "rmse": 6.7137,
+      "rmse_ci_95": [
+        4.6801,
+        9.1293
+      ],
+      "mae": 4.3295,
+      "mae_ci_95": [
+        3.561,
+        5.1798
+      ],
+      "medae": 3.1948,
+      "r2": 0.6278,
+      "r2_ci_95": [
+        0.5027,
+        0.772
+      ],
+      "model": "Ridge Regression",
+      "cv_rmse_mean": 6.9804,
+      "cv_rmse_std": 1.121,
+      "cv_r2_mean": 0.5474,
+      "train_time_sec": 0.0099,
+      "test_infer_ms": 4.177
+    },
+    {
+      "rmse": 11.0099,
+      "rmse_ci_95": [
+        8.6533,
+        13.8227
+      ],
+      "mae": 8.0895,
+      "mae_ci_95": [
+        7.0087,
+        9.2786
+      ],
+      "medae": 6.9582,
+      "r2": -0.001,
+      "r2_ci_95": [
+        -0.0345,
+        -0.0
+      ],
+      "model": "Naive Mean Baseline",
+      "cv_rmse_mean": 10.5174,
+      "cv_rmse_std": 1.8191,
+      "cv_r2_mean": -0.0165,
+      "train_time_sec": 0.0092,
+      "test_infer_ms": 4.793
+    }
+  ],
+  "slice_analysis": {
+    "area": {
+      "Rural": {
+        "count": 61,
+        "actual_mean": 9.73,
+        "pred_mean": 9.68,
+        "rmse": 5.332,
+        "mae": 3.409
+      },
+      "Urban": {
+        "count": 87,
+        "actual_mean": 13.71,
+        "pred_mean": 14.18,
+        "rmse": 4.898,
+        "mae": 3.39
+      }
+    },
+    "covid_phase": {
+      "Lockdown Shock (Apr-May 2020)": {
+        "count": 20,
+        "actual_mean": 24.07,
+        "pred_mean": 25.04,
+        "rmse": 10.448,
+        "mae": 9.306
+      },
+      "Onset (Mar 2020)": {
+        "count": 11,
+        "actual_mean": 13.04,
+        "pred_mean": 12.82,
+        "rmse": 3.534,
+        "mae": 3.012
+      },
+      "Pre-Covid (May 2019-Feb 2020)": {
+        "count": 107,
+        "actual_mean": 9.83,
+        "pred_mean": 9.79,
+        "rmse": 2.896,
+        "mae": 2.07
+      },
+      "Unlock Recovery (Jun 2020)": {
+        "count": 10,
+        "actual_mean": 10.87,
+        "pred_mean": 13.55,
+        "rmse": 7.768,
+        "mae": 6.21
+      }
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "region",
+      "importance_mean": 0.52299,
+      "importance_std": 0.07422
+    },
+    {
+      "feature": "covid_phase",
+      "importance_mean": 0.40027,
+      "importance_std": 0.07559
+    },
+    {
+      "feature": "log_employed",
+      "importance_mean": 0.29828,
+      "importance_std": 0.05159
+    },
+    {
+      "feature": "macro_zone",
+      "importance_mean": 0.22977,
+      "importance_std": 0.02754
+    },
+    {
+      "feature": "labour_participation_rate",
+      "importance_mean": 0.06442,
+      "importance_std": 0.02732
+    },
+    {
+      "feature": "month_index",
+      "importance_mean": 0.01238,
+      "importance_std": 0.00757
+    },
+    {
+      "feature": "area",
+      "importance_mean": 0.00492,
+      "importance_std": 0.00915
+    },
+    {
+      "feature": "month_cos",
+      "importance_mean": 0.0033,
+      "importance_std": 0.00332
+    },
+    {
+      "feature": "month_sin",
+      "importance_mean": 0.00313,
+      "importance_std": 0.00301
+    },
+    {
+      "feature": "is_lockdown_shock",
+      "importance_mean": 0.0025,
+      "importance_std": 0.00252
+    },
+    {
+      "feature": "month",
+      "importance_mean": 0.00143,
+      "importance_std": 0.00163
+    },
+    {
+      "feature": "quarter",
+      "importance_mean": -2e-05,
+      "importance_std": 0.00082
+    },
+    {
+      "feature": "is_covid_era",
+      "importance_mean": -0.00098,
+      "importance_std": 0.00054
+    }
+  ],
+  "chronological_validation": {
+    "split_description": "Train: May 2019-Apr 2020 | Test: May-Jun 2020",
+    "train_rows": 639,
+    "test_rows": 101,
+    "persistence_baseline": {
+      "rmse": 17.9426,
+      "mae": 13.0764,
+      "r2": -0.5735
+    },
+    "extratrees_temporal": {
+      "rmse": 12.7724,
+      "mae": 9.4574,
+      "r2": 0.2026
+    }
+  }
+}
